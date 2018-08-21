@@ -5,6 +5,7 @@ Welcome to the Reference wiki!
 * [Push code from local to remote repository](http://lepidllama.net/blog/how-to-push-an-existing-cloud9-project-to-github/)
 * [Linking with Jenkins for GIT commits](https://dzone.com/articles/how-to-start-working-with-the-github-plugin-for-je)
 * [Interview Questions](https://www.edureka.co/blog/interview-questions/git-interview-questions/)
+* [Revert and checking out](https://www.atlassian.com/git/tutorials/resetting-checking-out-and-reverting)
 
 ## Web Services
 * [Interview Questions](https://www.journaldev.com/9193/web-services-interview-questions-soap-restful#what-is-web-service)
